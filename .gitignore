@@ -1,0 +1,7 @@
+data/*.csv
+data/*_csv/
+data/part-*
+data/mr_output/
+*.exe
+*.pdf
+__pycache__/
